@@ -1,0 +1,185 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #eef1f5;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* CV CONTAINER */
+.cv-container {
+    max-width: 850px;
+    background: #ffffff;
+    padding: 45px 55px;
+    margin: 20px auto 40px;
+    border: 1px solid #ddd;
+}
+
+/* HEADER */
+.cv-header {
+    text-align: center;
+    border-bottom: 2px solid #17253b;
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+}
+
+.cv-header h1 {
+    color: #17253b;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.cv-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.contact-info {
+    font-size: 12px;
+    margin: 3px 0;
+    overflow-wrap: anywhere;
+}
+
+/* SECTIONS */
+.cv-section {
+    margin-bottom: 22px;
+}
+
+.cv-section h3 {
+    font-size: 15px;
+    color: #17253b;
+    font-weight: 700;
+    border-bottom: 1px solid #b38a3e;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.cv-section p {
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.cv-section h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.cv-section ul {
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.cv-section li {
+    margin-bottom: 4px;
+}
+
+.project,
+.education-item {
+    margin-bottom: 16px;
+}
+
+.declaration-place {
+    margin-top: 15px;
+}
+
+/* EDITABLE CONTENT */
+[contenteditable="true"] {
+    outline: none;
+}
+
+[contenteditable="true"]:focus {
+    background: #fff8e8;
+}
+
+/* PRINT / PDF */
+@page {
+    size: A4;
+    margin: 15mm;
+}
+
+@media print {
+
+    body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 10.5pt;
+        line-height: 1.45;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .cv-container {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .cv-header {
+        border-bottom: 1.5px solid #000;
+    }
+
+    .cv-header h1,
+    .cv-section h3,
+    .cv-section h4,
+    .cv-header h2 {
+        color: #000000;
+    }
+
+    .cv-section h3 {
+        border-bottom: 1px solid #555;
+    }
+
+    .cv-section,
+    .project,
+    .education-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: #000000;
+        text-decoration: none;
+    }
+
+    [contenteditable="true"]:focus {
+        background: transparent;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 576px) {
+
+    .cv-container {
+        padding: 25px 20px;
+        margin: 10px auto;
+    }
+
+    .cv-header h1 {
+        font-size: 24px;
+    }
+
+    .cv-header h2 {
+        font-size: 14px;
+    }
+
+    .contact-info {
+        font-size: 11px;
+    }
+}
